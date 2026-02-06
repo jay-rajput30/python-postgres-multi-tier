@@ -1,0 +1,29 @@
+# --- Python Virtual Environments ---
+# These are local to your machine; Docker creates its own inside the image.
+venv/
+env/
+ENV/
+.env/
+
+# --- Python Bytecode & Cache ---
+# These are generated files that don't belong in Git.
+__pycache__/
+*.py[cod]
+*$py.class
+
+# --- Flask & Environment Secrets ---
+# NEVER commit your real database passwords or secret keys.
+.env
+instance/
+.pytest_cache/
+
+# --- Database Data ---
+# Since your docker-compose uses a volume, make sure local DB exports stay out.
+*.sql
+*.sqlite
+postgres_data/
+
+# --- Docker & OS ---
+.DS_Store
+.vscode/
+.idea/
